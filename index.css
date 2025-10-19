@@ -1,0 +1,33 @@
+/* Google Maps Button */
+.gmaps-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    background: linear-gradient(45deg, #ff4500, #ff1e56); /* Smooth gradient */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+    width: fit-content;
+    min-width: 180px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Improve Hover Effect */
+.gmaps-btn:hover {
+    background: linear-gradient(45deg, #ff1e56, #ff4500);
+    transform: scale(1.05);
+    text-decoration: none;
+}
+
+/* Adjust Icon Position */
+.gmaps-btn img {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px; /* Space between icon & text */
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Website</title>
+    <link rel="stylesheet" href="home_page_style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Inked Map</div>
+        <ul>
+            <li><a href="register_page.html">Register</a></li>
+            <li><a href="index.html">Studios</a></li>
+        </ul>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="home">
+        <div class="container">
+            <h1>Welcome to InkedMap!</h1>
+            <p>Find the best tattoo studios near you and explore amazing designs.</p>
+            <a href="login_page.html" class="btn">Login</a>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.4.3/bcrypt.min.js"></script>
+    <script>
+        const saltRounds = 10;
+        const plainPassword = '12345';
+
+        bcrypt.hash(plainPassword, saltRounds, function(err, hash) {
+            if (err) {
+                console.error(err);
+                return;
+            }
+            console.log(hash);
+        });
+    </script>
+
+</body>
+</html>
